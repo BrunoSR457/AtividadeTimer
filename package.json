@@ -1,0 +1,12 @@
+{
+"name": "meu-aniversario",
+"version": "1.0.0",
+"private": true,
+"scripts": {
+"dev": "parcel index.html --open",
+"build": "parcel build index.html"
+},
+"devDependencies": {
+"parcel": "^2.12.0"
+}
+}
